@@ -1,0 +1,38 @@
+{
+  "peggedAssets": [
+    {
+      "id": "1",
+      "name": "Tether",
+      "symbol": "USDT",
+      "pegType": "peggedUSD",
+      "pegMechanism": "fiat-backed",
+      "circulating": {
+        "peggedUSD": 135000000000.0
+      },
+      "circulatingPrevDay": {
+        "peggedUSD": 134800000000.0
+      },
+      "circulatingPrevWeek": {
+        "peggedUSD": 133000000000.0
+      },
+      "price": 1.0001
+    },
+    {
+      "id": "99",
+      "name": "SampleDepegUSD",
+      "symbol": "DUSD",
+      "pegType": "peggedUSD",
+      "pegMechanism": "algorithmic",
+      "circulating": {
+        "peggedUSD": 75000000.0
+      },
+      "circulatingPrevDay": {
+        "peggedUSD": 80000000.0
+      },
+      "circulatingPrevWeek": {
+        "peggedUSD": 85000000.0
+      },
+      "price": 0.962
+    }
+  ]
+}

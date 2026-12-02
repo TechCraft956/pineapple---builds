@@ -1,0 +1,17 @@
+[
+  {
+    "governmenttype": "School District",
+    "governmentname": "Rio Grande City Grulla ISD",
+    "issuername": "Rio Grande City Grulla ISD",
+    "issuancename": "Unlimited Tax School Building Bonds, Series 2024",
+    "issuepurpose": "School Building",
+    "closingdate": "2024-08-15T00:00:00.000",
+    "lastprincipalpayment": "2049-02-15T00:00:00.000",
+    "maturitydate": "2049-02-15T00:00:00.000",
+    "fiscalyear": "2025",
+    "pledgetype": "GO",
+    "totalprincipaloutstanding": "41200000",
+    "totalinterestoutstanding": "19800000",
+    "totaldebtserviceoutstanding": "61000000"
+  }
+]

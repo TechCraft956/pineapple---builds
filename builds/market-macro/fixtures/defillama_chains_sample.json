@@ -1,0 +1,26 @@
+[
+  {
+    "gecko_id": "ethereum",
+    "tvl": 62500000000.5,
+    "tokenSymbol": "ETH",
+    "cmcId": "1027",
+    "name": "Ethereum",
+    "chainId": 1
+  },
+  {
+    "gecko_id": "solana",
+    "tvl": 9800000000.0,
+    "tokenSymbol": "SOL",
+    "cmcId": "5426",
+    "name": "Solana",
+    "chainId": null
+  },
+  {
+    "gecko_id": "binancecoin",
+    "tvl": 0,
+    "tokenSymbol": "BNB",
+    "cmcId": "1839",
+    "name": "Binance",
+    "chainId": 56
+  }
+]

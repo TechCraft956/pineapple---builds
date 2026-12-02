@@ -1,0 +1,26 @@
+{
+  "total24h": 7250000000.0,
+  "total7d": 49100000000.0,
+  "change_1d": 4.25,
+  "protocols": [
+    {
+      "name": "Uniswap",
+      "total24h": 2400000000.0,
+      "total7d": 16500000000.0,
+      "change_1d": 3.1,
+      "chains": [
+        "Ethereum",
+        "Arbitrum"
+      ]
+    },
+    {
+      "name": "Raydium",
+      "total24h": 1850000000.0,
+      "total7d": 12200000000.0,
+      "change_1d": 6.8,
+      "chains": [
+        "Solana"
+      ]
+    }
+  ]
+}

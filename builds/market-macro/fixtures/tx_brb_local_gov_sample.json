@@ -1,0 +1,19 @@
+[
+  {
+    "governmenttype": "County",
+    "governmentname": "Starr County",
+    "fiscalyear": "2025",
+    "taxratemo": "0.5512",
+    "taxrateis": "0.1420",
+    "taxratetotal": "0.6932",
+    "taxablevalue": "3450000000",
+    "population": "66000",
+    "pledgetype": "GO",
+    "totalprincipaloutstanding": "28500000",
+    "totalinterestoutstanding": "7100000",
+    "totaldebtserviceoutstanding": "35600000",
+    "godebttotaxablevalue": "0.00826",
+    "godebtservicetotaxablevalue": "0.01032",
+    "debtpercapitapledgetype": "431.82"
+  }
+]

@@ -1,0 +1,5 @@
+Source,Commodity,Country,Type,Unit_msr,Prod_2024,Prod_2025e,Reserves,Notes
+MCS2026,Lithium,Australia,Mine production,metric tons,88000,90000,7000000,Spodumene
+MCS2026,Lithium,United States,Mine production,metric tons,W,W,1800000,Withheld to avoid disclosing company proprietary data
+MCS2026,Copper,Chile,Mine production,thousand metric tons,5300,5400,190000,Refined and concentrate
+MCS2026,Sand and gravel,United States,Construction,million metric tons,950,960,,Excluded by focus filter

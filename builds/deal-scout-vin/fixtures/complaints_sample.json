@@ -1,0 +1,31 @@
+{
+  "count": 2,
+  "results": [
+    {
+      "odiNumber": 11500001,
+      "manufacturer": "Ford Motor Company",
+      "crash": false,
+      "fire": true,
+      "numberOfInjuries": 0,
+      "numberOfDeaths": 0,
+      "dateOfIncident": "12/31/1969",
+      "dateComplaintFiled": "06/15/2025",
+      "components": "ENGINE,ELECTRICAL SYSTEM",
+      "summary": "Under-hood wiring harness overheated while towing.",
+      "vin": "1FTFW1EF5FK"
+    },
+    {
+      "odiNumber": 11500002,
+      "manufacturer": "Ford Motor Company",
+      "crash": true,
+      "fire": false,
+      "numberOfInjuries": 1,
+      "numberOfDeaths": 0,
+      "dateOfIncident": "05/10/2025",
+      "dateComplaintFiled": "05/12/2025",
+      "components": "POWER TRAIN",
+      "summary": "Transmission abruptly downshifted to 1st gear at highway speed.",
+      "vin": "1FTFW1EF5FK"
+    }
+  ]
+}

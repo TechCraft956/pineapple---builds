@@ -1,0 +1,6 @@
+Survey,FIPS,FIPS,Region,Division,County,1-unit,,,2-units,,,3-4 units,,,5+ units,,,1-unit rep,,,2-units rep,,,3-4 units rep,,,5+ units rep,,
+Date,State,County,Code,Code,Name,Bldgs,Units,Value,Bldgs,Units,Value,Bldgs,Units,Value,Bldgs,Units,Value,Bldgs,Units,Value,Bldgs,Units,Value,Bldgs,Units,Value,Bldgs,Units,Value
+
+202609,48,427,3,7,Starr County,12,12,2160000,1,2,240000,0,0,0,0,0,0,10,10,1800000,1,2,240000,0,0,0,0,0,0
+202609,48,215,3,7,Hidalgo County,310,310,68200000,14,28,3500000,4,16,2100000,2,48,5400000,295,295,64900000,14,28,3500000,4,16,2100000,2,48,5400000
+202609,06,037,4,9,Los Angeles County,500,500,220000000,40,80,25000000,10,35,12000000,25,1200,310000000,500,500,220000000,40,80,25000000,10,35,12000000,25,1200,310000000
